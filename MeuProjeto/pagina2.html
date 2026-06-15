@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Para Denise ❤️</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <img src="foto2.jpg.jpg" alt="Denise" class="foto">
+
+    <h1 style="color: white;">Você é o amor da minha vida ❤️</h1>
+
+    <p>
+        Cada dia ao seu lado é especial.
+      
+        <div class="coracoes">
+    ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️
+</div>
+    </p>
+
+   <h2 style="color: white;">VOCE ACREDITA EM MILAGRE ???❤️</h2>
+
+<button onclick="respostaSim()">Sim</button>
+<button onclick="respostaNao()">Não</button>
+
+<br><br><br><br><br><br><br><br>
+
+<button id="btnMusica" onclick="document.getElementById('musica').play()">
+    🎵
+</button>
+
+<audio id="musica" loop>
+    <source src="anthony.mp3" type="audio/mpeg">
+</audio>
+
+<p id="resultado"></p>
+
+<script>
+
+    
+function respostaSim() {
+    document.getElementById("resultado").innerHTML = `
+       <h2 style="color: white;">❤️ Que bom! ❤️</h2>
+        <button onclick="verMilagre()">
+            ENTÃO VEJA SEU MILAGRE
+        </button>
+    `;
+}
+
+function verMilagre() {
+    document.getElementById("resultado").innerHTML = `
+        <img src="ANTHONY 1.jpeg" class="foto">
+
+        <img src="ANTHOY 2.jpeg" class="foto">
+
+        <h2 style="color: white;">Você é o meu milagre ❤️</h2>
+
+        <p style="color: white;">
+            O melhor presente que a vida me deu foi você. 🥰
+        </p>
+    `;
+}
+
+function respostaNao() {
+    document.getElementById("resultado").innerHTML =
+    "Resposta incorreta 😜❤️";
+}
+
+</script>
+
+</body>
+</html>
